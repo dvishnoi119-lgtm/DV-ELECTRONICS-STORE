@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>DV ELECTRONICS STORE</title>
+  <meta name="description" content="Shop mobiles, electronics, accessories and home appliances at DV Electronics Store.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#"><span class="brand-mark">DV</span><span>DV <b>ELECTRONICS STORE</b><small>Everything Electronics</small></span></a>
+  <a class="header-wa" href="https://wa.me/919252182535" target="_blank" rel="noopener">WhatsApp Order</a>
+</header>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">WELCOME TO DV ELECTRONICS STORE</p>
+    <h1>Technology for<br><em>everyday life.</em></h1>
+    <p>Explore mobiles, computers, TVs, home appliances and accessories.</p>
+    <a class="primary-btn" href="#shop">Explore products</a>
+  </div>
+  <div class="hero-art" aria-hidden="true"><div class="orb">DV</div><span class="float f1">📱</span><span class="float f2">🎧</span><span class="float f3">⌚</span></div>
+</section>
+<main id="shop">
+  <div class="section-heading"><div><p class="eyebrow">OUR COLLECTION</p><h2>Shop by category</h2></div></div>
+  <div id="categories" class="categories"></div>
+  <div class="section-heading product-heading"><div><p class="eyebrow">HANDPICKED FOR YOU</p><h2>Featured products</h2></div><input id="search" type="search" placeholder="Search products..." aria-label="Search products"></div>
+  <div id="products" class="products"></div>
+  <section class="how">
+    <h2>Easy & flexible ordering</h2>
+    <div class="how-grid"><div><b>01</b><h3>Choose products</h3><p>Add your favourites to the cart.</p></div><div><b>02</b><h3>Place your order</h3><p>Send your cart to us on WhatsApp.</p></div><div><b>03</b><h3>Pay your way</h3><p>Choose UPI or Cash on Delivery after confirming availability with the store.</p></div></div>
+  </section>
+</main>
+<footer><div class="footer-brand">DV ELECTRONICS STORE</div><p>For orders and product availability, contact us on WhatsApp.</p><a href="https://wa.me/919252182535" target="_blank" rel="noopener">WhatsApp: 9252182535</a><p class="fine">Product pictures and prices shown are sample placeholders. Confirm final price, stock, delivery and payment details with the store before paying.</p><p class="fine">© <span id="year"></span> DV Electronics Store</p></footer>
+<button id="cartFab" class="cart-fab" aria-label="Open cart">🛒 <span id="cartCount">0</span></button>
+<div id="cartPanel" class="cart-panel" aria-hidden="true">
+  <div class="cart-top"><h2>Your cart</h2><button id="closeCart" class="icon-btn" aria-label="Close cart">×</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-bottom"><div class="total"><span>Estimated total</span><b id="cartTotal">₹0</b></div><p class="fine">Prices are illustrative until confirmed by the store.</p><button id="whatsappCheckout" class="primary-btn full">Order on WhatsApp</button><div class="pay-box"><b>UPI payment (after store confirmation)</b><p>UPI ID: <strong>dvishnoi4@ybl</strong></p><a id="upiPay" class="secondary-btn full" href="#">Open UPI app</a><button id="copyUpi" class="text-btn">Copy UPI ID</button><p class="fine">Do not pay until the store confirms the order amount and availability. Never share your UPI PIN or OTP.</p></div><p class="cod-note">Cash on Delivery: request COD confirmation in WhatsApp before placing the order.</p></div>
+</div>
+<div id="shade" class="shade"></div>
+<script src="script.js"></script>
+</body>
+</html>
